@@ -4,10 +4,6 @@ Material didático desenvolvido para aulas de **Informática Básica, Tecnologia
 
 ## 🎯 Objetivo
 
-Compreender os conceitos de **armazenamento em nuvem, sincronização, backup e restauração**, desenvolvendo competências práticas para o gerenciamento seguro de arquivos em diferentes dispositivos e ambientes digitais.
-
-Ao final da atividade, o estudante deverá ser capaz de:
-
 * Compreender o conceito de armazenamento em nuvem;
 * Diferenciar armazenamento local e armazenamento em nuvem;
 * Compreender o funcionamento da sincronização de arquivos;
