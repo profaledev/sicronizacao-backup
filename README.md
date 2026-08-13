@@ -181,4 +181,3 @@ Para reduzir o risco de perda de dados, recomenda-se:
 
 
 
-Recomenda-se adaptar as atividades à plataforma de armazenamento em nuvem disponível para a turma, como Google Drive, Microsoft OneDrive ou outra solução institucional.
